@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrician Services Booking Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header_part_1">
+            <div class="header_part_1_left">
+                <img src="assets/IMG_20250618_142909_276-removebg-preview.png" alt="logo" class="logo_image" onclick="window.location.href='index.html'">
+                <h2>Electric dreams</h2>
+            </div>
+            <div class="header_part_1_right">
+                <button>Call(+91)12345676890</button>
+                <button>Book Now</button>
+            </div>
+        </div>
+        <div class="header_part_2">
+            <div class="header_part_2_search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search electricians">
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services<i class="ri-arrow-down-s-line" id="open-header-service-container"></i></a></li>
+                <li><a href="emergency.html">Emergency electrican</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="areas.html">Areas we services</a></li>
+                <li><a href="account.html">Account </a></li>
+                <li><a href="#" id="open-header-cart-container">Cart <span>1</span></a></li>
+            </ul>
+        </div>
+        <!-- ==================== HEADER SERVICE CONTAINER ================ -->
+        <div class="header_service_container" id="header-service-container">
+            <div class="header_service_part_1">
+                <button onclick="window.location.href='services.html'">Commercial services</button>
+                <h3>Commercial Lighting Installation</h3>
+                <h3>Commercial Electrician</h3>
+                <h3>Commercial Lighting</h3>
+                <h3>Commercial Switchboard</h3>
+                <h3>Electrical Testing & Tagging</h3>
+                <h3>Electrical Maintenance</h3>
+                <h3>Electrical Safety Inspection</h3>
+                <h3>Emergency & Outdoor Security Lighting</h3>
+            </div>
+            <div class="header_service_part_2">
+                <button onclick="window.location.href='residential.html'">Residential services</button>
+                <h3>Air Conditioner Installation</h3>
+                <h3>Appliance Installation</h3>
+                <h3>CCTV & Alarm Installation</h3>
+                <h3>Digital Antenna & TV Installation</h3>
+                <h3>Electrical Safety Inspection</h3>
+                <h3>Energy Assessment & Management</h3>
+                <h3>Smart Home Installation</h3>
+                <h3>Lighting, Fans and PowerPoints</h3>
+                <h3>Smoke Alarm Installation</h3>
+                <h3>Switchboard Health Check</h3>
+            </div>
+            <div class="header_service_part_3">
+                <button>Why Choose Us?</button>
+                <p>
+                    Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.
+                </p>
+            </div>
+        </div>
+        <!-- ==================== HEADER CART CONTAINER ================ -->
+        <div class="header_cart_container" id="header-cart-container">
+            <i class="ri-close-line" onclick="window.location.href='lighting.html'"></i>
+            <h2>Cart</h2>
+            <h3>Bulb/tubelight holder installation</h3>
+            <div class="header_cart_container_part_1">
+                <h3>Add</h3>
+                <div>
+                    <h4 id="header-cart-decrease">-</h4>
+                    <h4 id="header-cart-score">1</h4>
+                    <h4 id="header-cart-increase">+</h4>
+                </div>
+            </div>
+            <h4>Amount: ₹109</h4>
+            <p>Add ₹92 more to save on visitation fees</p>
+            <button onclick="window.location.href='cart.html'">Book now</button>
+            <div class="header_cart_container_part_2">
+                <div class="header_cart_container_part_2_content">
+                    <div>
+                        <i class="ri-discount-percent-fill"></i>
+                        <div>
+                            <h2>Get visitation fees offer</h2>
+                            <h3>On orders above ₹200</h3>
+                        </div>
+                    </div>
+                    <p>View more offers</p>
+                </div>
+            </div>
+            <div class="header_cart_container_part_3">
+                <h2>UC promise</h2>
+                <div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Verified professionals</h3>
+                    </div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Hassle free booking</h3>
+                    </div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Transparent pricing</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== SERVICES SECTION 1 ================ -->
+    <section class="services_section_1_container" id="services-section-container-1">
+        <div>
+            <h2>Commercial Services</h2>
+            <p>
+                Our licensed electricians are experienced in handling the unique electrical demands of 
+                commercial properties, from offices and retail spaces to restaurants and warehouses.
+            </p>
+        </div>
+        <div>
+            <img src="assets/IMG_20250617_202924_846.jpg" alt="Commercial services image">
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION 2 ================ -->
+    <section class="services_section_2_container" id="services-section-container-2">
+        <div class="services_section_2_blog" id="open-service-container-4">
+            <img src="assets/IMG_20250617_203029_459.jpg" alt="Lighting installation">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Lighting installation</h2>
+                    <p>
+                        Energy-efficient lighting solutions for your home or business.
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_191828_640.jpg" alt="Commercial electrician">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Commercial electrician</h2>
+                    <p>
+                        Specializes in installing, maintaining, and repairing
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_191851_312.jpg" alt="Commercial lighting">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Commercial lighting</h2>
+                    <p>
+                        Encompasses various illumination systems designed for functionality
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_191930_552.jpg" alt="Switchboard">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Switchboard</h2>
+                    <p>
+                        Troubleshooting electrical faults, replacing damaged components
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_191939_627.jpg" alt="Electrical testing& tagging">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Electrical testing& tagging</h2>
+                    <p>
+                        Safe for use by inspecting, testing, and labeling it with the results
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_192010_817.jpg" alt="Electrical maintenance">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Electrical maintenance</h2>
+                    <p>
+                        Inspecting, testing, and repairing electrical systems and equipment 
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_192050_373.jpg" alt="Electrical safety inspection">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Electrical safety inspection</h2>
+                    <p>
+                        Assesses a property's electrical system to ensure it meets safety standards 
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_2_blog">
+            <img src="assets/IMG_20250618_192114_988.jpg" alt="Emergency& outdoor security lighting">
+            <div class="services_section_2_blog_flex">
+                <div>
+                    <h2>Emergency& outdoor security lighting</h2>
+                </div>
+                <div>
+                    <i class="ri-arrow-right-line"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION 3 ================ -->
+    <section class="services_section_3_container" id="services-section-container-3">
+        <div class="services_section_3_left">
+            <h2>Get in Touch</h2>
+            <h3>Contact Electric Dreams</h3>
+            <div class="services_section_3_left_flex">
+                <div>
+                    <i class="ri-phone-line"></i>
+                </div>
+                <div>
+                    <h3>Call us 24/7</h3>
+                    <h3>(+91)1234567890</h3>
+                </div>
+            </div>
+            <div class="services_section_3_left_flex">
+                <div>
+                    <i class="ri-phone-line"></i>
+                </div>
+                <div>
+                    <h3>$ Callout free</h3>
+                    <h3>During business hours(7.00 AM-5.00PM)</h3>
+                </div>
+            </div>
+        </div>
+        <div class="services_section_3_right">
+            <div class="services_section_3_right_flex">
+                <div>
+                    <h2>First Name</h2>
+                    <input type="text" placeholder="First Name" class="input_placeholder_change" data-input="Narmatha">
+                </div>
+                <div>
+                    <h2>Last name</h2>
+                    <input type="text" placeholder="Last Name" class="input_placeholder_change" data-input="T">
+                </div>
+            </div>
+            <div class="services_section_3_right_flex">
+                <div>
+                    <h2>Phone Number</h2>
+                    <input type="number" placeholder="Phone Number" class="input_placeholder_change" data-input="XXXXXXXXXX">
+                </div>
+                <div>
+                    <h2>Email address</h2>
+                    <input type="email" placeholder="Email address" class="input_placeholder_change" data-input="name@gmail.com">
+                </div>
+            </div>
+            <div>
+                <h2>Address (Optional)</h2>
+                <input type="text" placeholder="Address" class="input_placeholder_change" data-input="2/38, east street">
+            </div>
+            <div>
+                <h2>How can we help?</h2>
+                <textarea placeholder="Type your message..." class="input_placeholder_change" data-input="Type Message.." rows="5"></textarea>
+            </div>
+            <button>Send Message</button>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION 4 ================ -->
+    <section class="services_section_4" id="services-section-container-4">
+        <div>
+            <h3>Lighting  Installation</h3>
+            <h2>Book Online or Call to Book Your Services </h2>
+        </div>
+        <div class="service_section_4_container">
+            <h2>Wall and ceiling Light</h2>
+            <div class="service_section_4_content">
+                <div class="service_section_4_blog" onclick="window.location.href='lighting.html'">
+                    <div class="service_section_4_blog_left">
+                        <h2>Bulb/ Tubelight holder installation</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹109</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (13).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>CFL to LED replacement</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹129</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (19).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>Decorative lights installation (per 5m)</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹119</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (18).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>Decorative lights uninstallation (per 20 m)</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹148</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (18).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>Decorative lantern installation</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹99</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (15).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>Chandelier installation (Upro 6 bulbs)</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹549</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (16).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+                <div class="service_section_4_blog">
+                    <div class="service_section_4_blog_left">
+                        <h2>Chandelier installation (More than 6 bulbs)</h2>
+                        <div>
+                            <i class="ri-star-fill"></i>
+                            <h3>5.67 (345k reviews)</h3>
+                        </div>
+                        <div>
+                            <h4>₹1099</h4>
+                            <ul>
+                                <li>20 mins</li>
+                            </ul>
+                        </div>
+                        <button onclick="window.location.href='lighting.html'">View Details</button>
+                    </div>
+                    <div class="service_section_4_blog_right">
+                        <img src="assets/image (16).png" alt="Service Section 4 Image 1">
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ==================== SECTION 6 CONTAINER 1 ================ -->
+        <div class="section_6_container_1">
+            <div>
+                <h2>Get in Touch with Electric Dreams Electrical Today</h2>
+            </div>
+            <div>
+                <p>Call(+91)12345676890</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ================ -->
+    <footer>
+        <div class="footer_container">
+            <div class="footer_part_1">
+                <div>
+                    <img src="assets/IMG_20250618_142909_276-removebg-preview.png" alt="logo" class="logo_image" onclick="window.location.href='index.html'">
+                    <h2>Electric dreams</h2>
+                </div>
+                <div>
+                    <p>
+                       Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth. 
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-google-line"></i>
+                </div>
+            </div>
+            <div class="footer_part_2">
+                <h2>Services</h2>
+                <h3>Lighting</h3>
+                <h3>Private Power Poles</h3>
+                <h3>Smoke Alarms</h3>
+                <h3>EV Chargers</h3>
+                <h3>Air Conditioning</h3>
+                <h3>Thermographic</h3>
+                <h3>View All</h3>
+            </div>
+            <div class="footer_part_3">
+                <h2>Company</h2>
+                <h3>About</h3>
+                <h3>Service Areas</h3>
+                <h3>Contact</h3>
+                <h3>Reviews</h3>
+                <h3>Resources</h3>
+                <h3>Sitemap</h3>
+            </div>
+            <div class="footer_part_4">
+                <h2>Get in Touch</h2>
+                <h3><i class="ri-map-pin-line"></i>Location, Chennai</h3>
+                <h3><i class="ri-phone-line"></i>(+91)1234567890</h3>
+                <h3><i class="ri-mail-line"></i>Support@electricdreams.com</h3>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPT ================ -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrician Services Booking Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header_part_1">
+            <div class="header_part_1_left">
+                <img src="assets/IMG_20250618_142909_276-removebg-preview.png" alt="logo" class="logo_image" onclick="window.location.href='index.html'">
+                <h2>Electric dreams</h2>
+            </div>
+            <div class="header_part_1_right">
+                <button>Call(+91)12345676890</button>
+                <button>Book Now</button>
+            </div>
+        </div>
+        <div class="header_part_2">
+            <div class="header_part_2_search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search electricians">
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services<i class="ri-arrow-down-s-line" id="open-header-service-container"></i></a></li>
+                <li><a href="emergency.html">Emergency electrican</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="areas.html">Areas we services</a></li>
+                <li><a href="account.html">Account </a></li>
+                <li><a href="#" id="open-header-cart-container">Cart <span>1</span></a></li>
+            </ul>
+        </div>
+        <!-- ==================== HEADER SERVICE CONTAINER ================ -->
+        <div class="header_service_container" id="header-service-container">
+            <div class="header_service_part_1">
+                <button onclick="window.location.href='services.html'">Commercial services</button>
+                <h3>Commercial Lighting Installation</h3>
+                <h3>Commercial Electrician</h3>
+                <h3>Commercial Lighting</h3>
+                <h3>Commercial Switchboard</h3>
+                <h3>Electrical Testing & Tagging</h3>
+                <h3>Electrical Maintenance</h3>
+                <h3>Electrical Safety Inspection</h3>
+                <h3>Emergency & Outdoor Security Lighting</h3>
+            </div>
+            <div class="header_service_part_2">
+                <button onclick="window.location.href='residential.html'">Residential services</button>
+                <h3>Air Conditioner Installation</h3>
+                <h3>Appliance Installation</h3>
+                <h3>CCTV & Alarm Installation</h3>
+                <h3>Digital Antenna & TV Installation</h3>
+                <h3>Electrical Safety Inspection</h3>
+                <h3>Energy Assessment & Management</h3>
+                <h3>Smart Home Installation</h3>
+                <h3>Lighting, Fans and PowerPoints</h3>
+                <h3>Smoke Alarm Installation</h3>
+                <h3>Switchboard Health Check</h3>
+            </div>
+            <div class="header_service_part_3">
+                <button>Why Choose Us?</button>
+                <p>
+                    Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.
+                </p>
+            </div>
+        </div>
+        <!-- ==================== HEADER CART CONTAINER ================ -->
+        <div class="header_cart_container" id="header-cart-container">
+            <i class="ri-close-line" onclick="window.location.href='lighting.html'"></i>
+            <h2>Cart</h2>
+            <h3>Bulb/tubelight holder installation</h3>
+            <div class="header_cart_container_part_1">
+                <h3>Add</h3>
+                <div>
+                    <h4 id="header-cart-decrease">-</h4>
+                    <h4 id="header-cart-score">1</h4>
+                    <h4 id="header-cart-increase">+</h4>
+                </div>
+            </div>
+            <h4>Amount: ₹109</h4>
+            <p>Add ₹92 more to save on visitation fees</p>
+            <button onclick="window.location.href='cart.html'">Book now</button>
+            <div class="header_cart_container_part_2">
+                <div class="header_cart_container_part_2_content">
+                    <div>
+                        <i class="ri-discount-percent-fill"></i>
+                        <div>
+                            <h2>Get visitation fees offer</h2>
+                            <h3>On orders above ₹200</h3>
+                        </div>
+                    </div>
+                    <p>View more offers</p>
+                </div>
+            </div>
+            <div class="header_cart_container_part_3">
+                <h2>UC promise</h2>
+                <div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Verified professionals</h3>
+                    </div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Hassle free booking</h3>
+                    </div>
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h3>Transparent pricing</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== SECTION 1 CONTAINER ================ -->
+    <section class="section_1_container">
+        <div>
+            <img src="assets/section_1_image.png" alt="Section 1 Image">
+        </div>
+        <div>
+            <h2>Your Trusted Experts for All Things Electrical</h2>
+            <p>
+                From residential upgrades to large-scale commercial projects, we deliver expert service, quality workmanship, and reliable results.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 2 CONTAINER ================ -->
+    <section class="section_2">
+    <h2>Our Services</h2>
+        <div class="section_2_container" id="section-2-slider">
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_203034_690.jpg" alt="Air Conditioning">
+                <h2>Air Conditioning</h2>
+                <p>
+                    Stay Cool & Comfortable, Professional installation and servicing for efficient cooling and heating.
+                </p>
+            </div>
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_203029_459.jpg" alt="Energy-Efficient Lighting">
+                <h2>Energy-Efficient Lighting</h2>
+                <p>
+                    Energy-efficient lighting solutions for your home or business.
+                </p>
+            </div>
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_203117_924.jpg" alt="Fast & Reliable Electrical Help">
+                <h2>Fast & Reliable Electrical Help</h2>
+                <p>
+                    24/7 emergency electrical repairs to restore power and fix urgent issues.
+                </p>
+            </div>
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_203423_152.jpg" alt="Enhance Convienience & Efficiency">
+                <h2>Enhance Convienience & Efficiency</h2>
+                <p>
+                    Upgrade your home with smart lighting, automation, and energy-efficient technology.
+                </p>
+            </div>
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_204321_690.jpg" alt="Safe & Reliable Power Distribution">
+                <h2>Safe & Reliable Power Distribution</h2>
+                <p>
+                    Upgrade your switchboard for improved safety, efficiency and capacity.
+                </p>
+            </div>
+            <div class="section_2_slider">
+                <img src="assets/IMG_20250617_204257_452.jpg" alt="Protect Your Home">
+                <h2>Protect Your Home</h2>
+                <p>
+                    Ensure your home is safe with properly installed smoke alarms.
+                </p>
+            </div>
+        </div>
+        <div class="section_2_button">
+            <button onclick="window.location.href='services.html'">View Services</button>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 3 CONTAINER ================ -->
+    <section class="section_3">
+        <h2>Why choose us?</h2>
+        <div class="section_3_container">
+            <div class="section_3_left">
+                <div>
+                    <div>
+                        <img src="assets/IMG_20250617_213926_902.jpg" alt="Section 3 Image 1">
+                    </div>
+                    <div>
+                        <img src="assets/IMG_20250617_213858_644.jpg" alt="Section 3 Image 2">
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <img src="assets/IMG_20250617_213845_502.jpg" alt="Section 3 Image 3">
+                    </div>
+                    <div>
+                        <img src="assets/IMG_20250617_213829_655.jpg" alt="Section 3 Image 4">
+                    </div>
+                </div>
+            </div>
+            <div class="section_3_right">
+                <p>
+                    Our team is fully licensed and accredited, bringing extensive experience and recognised 
+                    qualifications in electrical, solar, air conditioning, and more.
+                </p>
+                <div class="section_3_right_blog_container">
+                    <div>
+                        <div class="section_3_right_blog">
+                            <div class="section_3_right_blog_content">
+                                <i class="ri-plug-line"></i>
+                                <h2>50+</h2>
+                            </div>
+                            <h3>Years of Industry Experience</h3>
+                            <p>Combining decades of expertise to provide reliable, effective electrical solutions.</p>
+                        </div>
+                        <div class="section_3_right_blog">
+                            <div class="section_3_right_blog_content">
+                                <i class="ri-wrench-line"></i>
+                                <h2>5000+</h2>
+                            </div>
+                            <h3>Projects Completed</h3>
+                            <p>Reflecting the trust businesses and home owners place in us for ongoing electrical services.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="section_3_right_blog">
+                            <div class="section_3_right_blog_content">
+                                <i class="ri-thumb-up-line"></i>
+                                <h2>98%</h2>
+                            </div>
+                            <h3>First-Time Fix Rate</h3>
+                            <p>Proving our efficiency in diagnosing and resolving electrical issues on the first visit.</p>
+                        </div>
+                        <div class="section_3_right_blog">
+                            <div class="section_3_right_blog_content">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                                <h2>10M</h2>
+                            </div>
+                            <h3>Client Energy Savings</h3>
+                            <p>Estimating the financial impact our solutions have had in reducing energy costs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 4 CONTAINER ================ -->
+    <section class="section_4">
+        <h2>Our Proven Three Step Process</h2>
+        <div class="section_4_container">
+            <div class="section_4_blog">
+                <h2>1</h2>
+                <h3>Consultation & Assessment</h3>
+                <p>
+                    We begin by understanding your specific needs and goals. Our experts conduct a thorough assessment 
+                    to recommend the best electrical solutions tailored to your requirements.
+                </p>
+            </div>
+            <div class="section_4_blog">
+                <h2>2</h2>
+                <h3>Detailed Quote</h3>
+                <p>
+                    After assessing your needs, we provide a clear, detailed proposal outlining the 
+                    recommended approach, estimated timelines, and costs, so you know exactly what to expect.
+                </p>
+            </div>
+            <div class="section_4_blog">
+                <h2>3</h2>
+                <h3>Installation & Support</h3>
+                <p>
+                    Our certified team completes your project with precision and efficiency, keeping 
+                    you informed every step of the way. After installation, we provide guidance and ongoing support.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 5 CONTAINER ================ -->
+    <section class="section_5">
+        <h2>What Our Happy Customers Are Saying</h2>
+        <p>Discover why our clients trust us to keep their homes and businesses spotless.</p>
+        <div class="section_5_container">
+            <div class="section_5_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <p>
+                    Had my private power pole replaced, they did an exceptional job. Competitive pricing,
+                    was well below the other quotes I got for the job, Great service!
+                </p>
+                <div>
+                    <img src="assets/image (12).png" alt="Stephen Watts">
+                    <div>
+                        <h2>Stephen Watts</h2>
+                        <h2>Private Power Pole Installation</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="section_5_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <p>
+                    Connor was very diligent in troubleshooting our outdoor low voltage lighting.
+                    No problem now, all resolved by Connor, he's a good troubleshooter. 
+                </p>
+                <div>
+                    <img src="assets/image (11).png" alt="Dean McKenzie">
+                    <div>
+                        <h2>Dean McKenzie</h2>
+                        <h2>Outdoor Lighting</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="section_5_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <p>
+                    Connor and the team done an exceptional job at our property on a number of electrical tasks 
+                    including the installation of downlights and ceiling fans. 
+                </p>
+                <div>
+                    <img src="assets/image (9).png" alt="Daniel Pollifrone">
+                    <div>
+                        <h2>Daniel Pollifrone</h2>
+                        <h2>Lighting & Ceiling Fans</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="section_5_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <p>
+                    Had my power short out, called after hours, they came out within the hour and had 
+                    my power back up in no time! Reasonable pricing and knowledgeable tradesman. Great job mate.
+                </p>
+                <div>
+                    <img src="assets/image (10).png" alt="Dean Orchard">
+                    <div>
+                        <h2>Dean Orchard</h2>
+                        <h2>Emergency Call-Out</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6 CONTAINER ================ -->
+    <section class="section_6">
+        <h2>Trusted Brands We Work With</h2>
+        <div class="section_6_container">
+            <div>
+                <img src="assets/image (5).png" alt="Section 6 Image 1">
+                <img src="assets/image (6).png" alt="Section 6 Image 2">
+                <img src="assets/image (7).png" alt="Section 6 Image 3">
+                <img src="assets/image (8).png" alt="Section 6 Image 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION 6 CONTAINER 1 ================ -->
+    <div class="section_6_container_1">
+        <div>
+            <h2>Get in Touch with Electric Dreams Electrical Today</h2>
+        </div>
+        <div>
+            <p>Call(+91)12345676890</p>
+        </div>
+    </div>
+
+    <!-- ==================== SECTION 7 CONTAINER ================ -->
+    <section class="section_7">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about our services.</p>
+        <div class="section_7_container">
+            <div>
+                <h2>Did you charge call-out fee?</h2>
+                <p>
+                    No! We offer a $0 callout fee During Business Hours, so you only pay for the work we do—no hidden costs or surprises.
+                </p>
+            </div>
+            <div>
+                <h2>Do you offer emergency electrical services?</h2>
+                <p>
+                    Yes! We provide 24/7 emergency electrical repairs, ensuring you get fast and reliable service when you need it most.
+                </p>
+            </div>
+            <div>
+                <h2>Do you work with business and commercial properties?</h2>
+                <p>
+                    Yes! We provide comprehensive commercial electrical services, including office fit-outs, lighting upgrades, and compliance testing.
+                </p>
+            </div>
+            <div>
+                <h2>Are you licensed and insured?</h2>
+                <p>
+                    Yes! Voltaic Electrical is fully licensed and insured, ensuring all work meets Australian safety standards.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ================ -->
+    <footer>
+        <div class="footer_container">
+            <div class="footer_part_1">
+                <div>
+                    <img src="assets/IMG_20250618_142909_276-removebg-preview.png" alt="logo" class="logo_image" onclick="window.location.href='index.html'">
+                    <h2>Electric dreams</h2>
+                </div>
+                <div>
+                    <p>
+                       Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth. 
+                    </p>
+                </div>
+                <div>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-google-line"></i>
+                </div>
+            </div>
+            <div class="footer_part_2">
+                <h2>Services</h2>
+                <h3>Lighting</h3>
+                <h3>Private Power Poles</h3>
+                <h3>Smoke Alarms</h3>
+                <h3>EV Chargers</h3>
+                <h3>Air Conditioning</h3>
+                <h3>Thermographic</h3>
+                <h3>View All</h3>
+            </div>
+            <div class="footer_part_3">
+                <h2>Company</h2>
+                <h3>About</h3>
+                <h3>Service Areas</h3>
+                <h3>Contact</h3>
+                <h3>Reviews</h3>
+                <h3>Resources</h3>
+                <h3>Sitemap</h3>
+            </div>
+            <div class="footer_part_4">
+                <h2>Get in Touch</h2>
+                <h3><i class="ri-map-pin-line"></i>Location, Chennai</h3>
+                <h3><i class="ri-phone-line"></i>(+91)1234567890</h3>
+                <h3><i class="ri-mail-line"></i>Support@electricdreams.com</h3>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPT ================ -->
+    <script src="script.js"></script>
+</body>
+</html>
